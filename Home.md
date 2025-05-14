@@ -1,5 +1,3 @@
-Welcome to the cs371 spring 2025 teamproject-superchess-com wiki! This is the home page of our wiki. 
-
 The group consists of: Minh Ong, Juan Leanos, Jordan Garcia, Sebastian Rodriguez, Isaiah Van Der Wangen. 
 
 # Goal: 
